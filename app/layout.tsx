@@ -1,38 +1,25 @@
 import type { Metadata } from "next";
-import { Outfit, Ovo } from "next/font/google";
 import "./globals.css";
 
-
-
-const outfit = Outfit({
-  subsets: ["latin"],  weight : ["400", "500", "600", "700"],
-});
-
-const ovo = Ovo({
-  subsets: ["latin"],  weight : ["400"]
-});
-
 export const metadata: Metadata = {
-  title: "Portfolio | Ibrahima",
-  description: "",
+  title: "Ibrahima Diallo — Développeur logiciel junior",
+  description:
+    "Portfolio de Ibrahima Diallo, développeur logiciel junior basé à Ottawa. Spécialisé en Python, JavaScript, React, Node.js et Azure AI.",
+  openGraph: {
+    title: "Ibrahima Diallo — Développeur logiciel junior",
+    description: "Portfolio professionnel — Ottawa / Gatineau",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" className="scroll-smooth dark">
-      <body
-        className={`${outfit.className} ${ovo.className} antialiased leading-8 overflow-x-hidden `}
-      >
-        
-        {children}
-        
-        
-        
-      </body>
+    <html lang="fr">
+      <body>{children}</body>
     </html>
   );
 }

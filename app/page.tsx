@@ -1,27 +1,30 @@
-'use client';
-import { Provider } from 'react-redux';
-import Navbar from './components/Navbar';
-import Header from './components/Header';
-import About from './components/About';
-import Services from './components/Services';
-import Projets from './components/Projets';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import store from './store/store';
-import './globals.css';
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import About from "@/components/About";
+import Skills from "@/components/Skills";
+import Projects from "@/components/Projects";
+import Education from "@/components/Education";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <Provider store={store}>
-      <>
-        <Navbar />
-        <Header />
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <div className="h-px bg-ink/10 max-w-4xl mx-auto" />
         <About />
-        <Services />
-        <Projets />
+        <div className="h-px bg-ink/10 max-w-4xl mx-auto" />
+        <Skills />
+        <div className="h-px bg-ink/10 max-w-4xl mx-auto" />
+        <Projects />
+        <div className="h-px bg-ink/10 max-w-4xl mx-auto" />
+        <Education />
+        <div className="h-px bg-ink/10 max-w-4xl mx-auto" />
         <Contact />
-        <Footer />
-      </>
-    </Provider>
+      </main>
+      <Footer />
+    </>
   );
 }

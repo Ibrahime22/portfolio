@@ -1,4 +1,48 @@
-![Image](https://github.com/user-attachments/assets/2af33f78-1869-4449-8c56-3252c9b3c48c)
-![Image](https://github.com/user-attachments/assets/291b9b44-75ea-4364-8af0-f856cd4306c5)
-![Image](https://github.com/user-attachments/assets/6d8bb3a4-3dde-46cf-8620-4c0ed0a51748)
-![Image](https://github.com/user-attachments/assets/61a61827-f6ac-4272-9018-43df85f28b25)
+# Portfolio — Ibrahima Diallo
+
+Portfolio personnel de développeur logiciel et technicien informatique.
+
+**En ligne : [portfolio-ibrahima-diallo.vercel.app](https://portfolio-ibrahima-diallo.vercel.app)**
+
+![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-hébergé-black?logo=vercel)
+
+## Contenu du site
+
+- Présentation et parcours
+- Compétences : langages, cadriciels, outils
+- Projets, avec captures d'écran
+- Formation et certificats
+- Contact
+
+## Technologies
+
+Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, hébergement sur Vercel.
+
+## Lancer en local
+
+```bash
+npm install
+npm run dev
+```
+
+Puis ouvrir <http://localhost:3000>.
+
+Pour une version de production : `npm run build` puis `npm start`.
+
+## Organisation
+
+```
+app/           page principale, mise en page et styles
+components/    sections du site (Hero, About, Skills, Projects, Education, Contact…)
+lib/data.ts    tout le contenu du site (textes, projets, compétences)
+public/        captures des projets
+```
+
+Pour modifier le contenu, il suffit d'éditer `lib/data.ts`.
+
+## Auteur
+
+**Ibrahima Diallo** · [GitHub](https://github.com/Ibrahime22) · [LinkedIn](https://www.linkedin.com/in/ibrahima-diallo-31b52b160)

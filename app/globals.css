@@ -1,61 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
 
-@import "tailwindcss";
-
-*{
-  font-family: Outfit;
+:root {
+  --accent: #1a6b4a;
+  --accent-mid: #2d9e70;
+  --accent-light: #d6ede3;
 }
 
-/* body {
-  font-family: 'Arial', sans-serif;
-  background-color: #f2f2f2;
-  padding: 2rem;
-  margin: 0;
+html {
+  scroll-behavior: smooth;
 }
 
-form {
-  background: white;
-  padding: 2rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  max-width: 400px;
-  margin: auto;
+body {
+  font-family: 'Sora', sans-serif;
+  background-color: #f5f4f0;
+  color: #1a1a18;
 }
 
-input, textarea {
-  width: 100%;
-  padding: 0.75rem;
-  margin-top: 1rem;
-  margin-bottom: 1rem;
-  border-radius: 6px;
-  border: 1px solid #ccc;
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-button {
-  padding: 0.75rem 1.5rem;
-  background-color: #0070f3;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-weight: bold;
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
 }
 
-button:hover {
-  background-color: #005bb5;
+.animate-fade-up {
+  animation: fadeUp 0.7s ease forwards;
 }
 
-.error {
-  color: red;
-  font-size: 0.9rem;
-  margin-bottom: 1rem;
-  margin-top: -0.5rem;
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; }
+
+.opacity-0 { opacity: 0; }
+
+.pulse-dot {
+  animation: pulse-dot 2s infinite;
 }
-
-.container {
-  max-width: 500px;
-  margin: auto;
-  margin-top: 3rem;
-} */
-
-
