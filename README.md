@@ -1,5 +1,7 @@
 # Portfolio — Ibrahima Diallo
 
+**Français** · [English](README.en.md)
+
 Portfolio personnel de développeur logiciel et technicien informatique.
 
 **En ligne : [portfolio-ibrahima-diallo.vercel.app](https://portfolio-ibrahima-diallo.vercel.app)**
@@ -42,6 +44,10 @@ public/        captures des projets
 ```
 
 Pour modifier le contenu, il suffit d'éditer `lib/data.ts`.
+
+## Licence
+
+[MIT](LICENSE)
 
 ## Auteur
 
