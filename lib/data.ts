@@ -77,6 +77,16 @@ export const data = {
   projects: [
     {
       num: "01",
+      name: "Logiciel de gestion de réunion mensuelle — Thierno Samba",
+      description:
+        "Logiciel complet développé pour une association guinéenne (Conakry et diaspora) : site web installable pour le bureau et espace personnel pour chaque membre. Cotisations et paiements Orange Money, émargement par code QR, votes en ligne, caisse, rapports PDF et Excel, notifications, mode hors ligne, français et anglais, version Windows (WPF). Mis en ligne sur Oracle Cloud avec Docker et HTTPS, sauvegardes chiffrées, tests automatisés (xUnit, Playwright) et intégration continue GitHub Actions.",
+      techs: ["C#", "ASP.NET Core", ".NET 10", "JavaScript", "SQLite", "WPF", "Docker", "Oracle Cloud", "Playwright", "GitHub Actions"],
+      featuredTechs: ["C#", "ASP.NET Core", "Docker"],
+      image: "/projects/reunion-mensuelle.png",
+      github: "https://github.com/Ibrahime22/reunion-mensuelle",
+    },
+    {
+      num: "02",
       name: "Give It Away — Plateforme de réemploi",
       description:
         "Contribution au développement d'une plateforme web Node.js favorisant l'échange et la réutilisation d'objets. Développement des fonctionnalités de gestion des utilisateurs, des échanges et des notifications.",
@@ -85,7 +95,7 @@ export const data = {
       image: "/projects/give-it-away.png",
     },
     {
-      num: "02",
+      num: "03",
       name: "Application mobile de gestion de tontine",
       description:
         "Conception des fonctionnalités d'inscription des membres, de suivi des cotisations et d'historique des paiements dans un système financier communautaire.",
@@ -94,7 +104,7 @@ export const data = {
       image: "/projects/tontine.png",
     },
     {
-      num: "03",
+      num: "04",
       name: "Applications React.js & Next.js",
       description:
         "Développement d'interfaces utilisateur responsives connectées à des API REST. Mise en place de composants réutilisables et optimisation des performances de rendu.",
@@ -103,7 +113,7 @@ export const data = {
       image: "/projects/react-nextjs.png",
     },
     {
-      num: "04",
+      num: "05",
       name: "Projet d'intégration académique",
       description:
         "Analyse UML complète, conception du schéma de base de données et développement d'un système web selon des méthodologies agiles, incluant sprints et revues de code.",
@@ -112,7 +122,7 @@ export const data = {
       image: "/projects/projet-academique.png",
     },
     {
-      num: "05",
+      num: "06",
       name: "Tests logiciels & assurance qualité",
       description:
         "Rédaction de cas de test, identification et documentation des bogues, mise en place d'un cycle d'amélioration continue pour garantir la qualité des livrables.",
@@ -121,7 +131,7 @@ export const data = {
       image: "/projects/tests-logiciels.png",
     },
     {
-      num: "06",
+      num: "07",
       name: "Système de Gestion Immobilière",
       description:
         "Plateforme complète de gestion immobilière multi-technologies : dashboard web Laravel pour les gestionnaires (CRUD propriétés, locataires, contrats, paiements, tableau de bord avec statistiques), API REST Spring Boot sécurisée par JWT, et application mobile Flutter connectée aux deux backends via une base de données MySQL partagée.",
