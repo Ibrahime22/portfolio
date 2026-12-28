@@ -37,12 +37,19 @@ export default function Projects() {
                     </span>
                   ))}
                 </div>
-                {project.github && (
-                  <a href={project.github} target="_blank" rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 mt-5 text-[13px] font-medium text-accent hover:underline">
-                    {t.projects.code} <span aria-hidden="true">↗</span>
-                  </a>
-                )}
+                <div className="flex flex-wrap gap-x-6 gap-y-2 mt-5">
+                  {project.etude && (
+                    <a href={project.etude} className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accent text-white text-[13px] font-medium hover:bg-[#145438] transition-colors">
+                      {t.projects.etude} <span aria-hidden="true">→</span>
+                    </a>
+                  )}
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 py-2 text-[13px] font-medium text-accent hover:underline">
+                      {t.projects.code} <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           </Reveal>

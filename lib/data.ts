@@ -19,6 +19,7 @@ type Projet = {
   image?: string;
   github?: string;
   note?: string;
+  etude?: string;
 };
 
 type Contenu = {
@@ -28,7 +29,7 @@ type Contenu = {
   about: { titre: string[]; paragraphes: string[]; stats: { value: string; label: string }[] };
   experience: { titre: string; postes: { period: string; title: string; org: string; points: string[] }[] };
   skills: { titre: string; groupes: { category: string; skills: { name: string; featured?: boolean }[] }[] };
-  projects: { titre: string; code: string; liste: Projet[] };
+  projects: { titre: string; code: string; etude: string; liste: Projet[] };
   certifications: { titre: string; liste: { titre: string; org: string; date: string; details?: string[] }[] };
   education: { titre: string; liste: { period: string; degree: string; school: string; note?: string; tags: string[] }[] };
   contactSection: { titre: string[]; texte: string; email: string };
@@ -41,12 +42,12 @@ const thiernoSambaTechs = ["C#", "ASP.NET Core", ".NET 10", "JavaScript", "SQLit
 export const contenu: Record<Langue, Contenu> = {
   fr: {
     nav: [
-      { href: "#about", label: "À propos" },
-      { href: "#experience", label: "Expérience" },
-      { href: "#projects", label: "Projets" },
-      { href: "#skills", label: "Compétences" },
-      { href: "#certifications", label: "Certifications" },
-      { href: "#contact", label: "Contact" },
+      { href: "/#about", label: "À propos" },
+      { href: "/#experience", label: "Expérience" },
+      { href: "/#projects", label: "Projets" },
+      { href: "/#skills", label: "Compétences" },
+      { href: "/#certifications", label: "Certifications" },
+      { href: "/#contact", label: "Contact" },
     ],
     contact: "Me contacter",
     sections: ["À propos", "Expérience", "Projets", "Compétences", "Certifications", "Formation", "Contact"],
@@ -94,12 +95,6 @@ export const contenu: Record<Langue, Contenu> = {
           ],
         },
         {
-          period: "Stage",
-          title: "Stagiaire en développement logiciel",
-          org: "Altgras",
-          points: ["Participation au développement d'applications au sein d'une équipe, avec Git et une méthode agile."],
-        },
-        {
           period: "Janv. 2020 — juin 2022",
           title: "Technicien informatique",
           org: "Orange Guinée · Conakry",
@@ -107,6 +102,12 @@ export const contenu: Record<Langue, Contenu> = {
             "Installation, configuration et entretien des postes de travail et des équipements réseau.",
             "Soutien aux utilisateurs et résolution d'incidents matériels et logiciels.",
           ],
+        },
+        {
+          period: "Oct. 2019 — janv. 2020",
+          title: "Stagiaire en développement logiciel",
+          org: "Altgras",
+          points: ["Participation au développement d'applications au sein d'une équipe, avec Git et une méthode agile."],
         },
       ],
     },
@@ -149,6 +150,7 @@ export const contenu: Record<Langue, Contenu> = {
     projects: {
       titre: "Ce que j'ai construit",
       code: "Voir le code sur GitHub",
+      etude: "Lire l'étude de cas",
       liste: [
         {
           name: "Logiciel de gestion de réunion mensuelle — Thierno Samba",
@@ -164,6 +166,7 @@ export const contenu: Record<Langue, Contenu> = {
           featuredTechs: ["C#", "ASP.NET Core", "Docker"],
           image: "/projects/reunion-mensuelle.png",
           github: "https://github.com/Ibrahime22/reunion-mensuelle",
+          etude: "/projets/thierno-samba",
         },
         {
           name: "Système de gestion immobilière",
@@ -191,6 +194,13 @@ export const contenu: Record<Langue, Contenu> = {
           featuredTechs: ["Power Apps"],
           image: "/projects/power-apps.png",
           github: "https://github.com/Ibrahime22/Power-Apps-Projects",
+        },
+        {
+          name: "Application mobile de gestion de tontine",
+          description:
+            "Conception des fonctionnalités d'inscription des membres, de suivi des cotisations et d'historique des paiements d'un système financier communautaire (tontine).",
+          techs: ["Mobile", "SQL", "Gestion de données"],
+          featuredTechs: ["Mobile"],
         },
         {
           name: "Give It Away — plateforme de réemploi",
@@ -250,12 +260,12 @@ export const contenu: Record<Langue, Contenu> = {
 
   en: {
     nav: [
-      { href: "#about", label: "About" },
-      { href: "#experience", label: "Experience" },
-      { href: "#projects", label: "Projects" },
-      { href: "#skills", label: "Skills" },
-      { href: "#certifications", label: "Certifications" },
-      { href: "#contact", label: "Contact" },
+      { href: "/#about", label: "About" },
+      { href: "/#experience", label: "Experience" },
+      { href: "/#projects", label: "Projects" },
+      { href: "/#skills", label: "Skills" },
+      { href: "/#certifications", label: "Certifications" },
+      { href: "/#contact", label: "Contact" },
     ],
     contact: "Contact me",
     sections: ["About", "Experience", "Projects", "Skills", "Certifications", "Education", "Contact"],
@@ -303,12 +313,6 @@ export const contenu: Record<Langue, Contenu> = {
           ],
         },
         {
-          period: "Internship",
-          title: "Software development intern",
-          org: "Altgras",
-          points: ["Took part in application development within a team, using Git and an agile method."],
-        },
-        {
           period: "Jan 2020 — Jun 2022",
           title: "IT technician",
           org: "Orange Guinée · Conakry",
@@ -316,6 +320,12 @@ export const contenu: Record<Langue, Contenu> = {
             "Installed, configured and maintained workstations and network equipment.",
             "Supported users and resolved hardware and software incidents.",
           ],
+        },
+        {
+          period: "Oct 2019 — Jan 2020",
+          title: "Software development intern",
+          org: "Altgras",
+          points: ["Took part in application development within a team, using Git and an agile method."],
         },
       ],
     },
@@ -358,6 +368,7 @@ export const contenu: Record<Langue, Contenu> = {
     projects: {
       titre: "What I have built",
       code: "View the code on GitHub",
+      etude: "Read the case study",
       liste: [
         {
           name: "Monthly meeting management system — Thierno Samba",
@@ -373,6 +384,7 @@ export const contenu: Record<Langue, Contenu> = {
           featuredTechs: ["C#", "ASP.NET Core", "Docker"],
           image: "/projects/reunion-mensuelle.png",
           github: "https://github.com/Ibrahime22/reunion-mensuelle",
+          etude: "/projets/thierno-samba",
         },
         {
           name: "Property management system",
@@ -400,6 +412,13 @@ export const contenu: Record<Langue, Contenu> = {
           featuredTechs: ["Power Apps"],
           image: "/projects/power-apps.png",
           github: "https://github.com/Ibrahime22/Power-Apps-Projects",
+        },
+        {
+          name: "Mobile app for managing a tontine",
+          description:
+            "Designed the member registration, contribution tracking and payment history features of a community savings system (tontine).",
+          techs: ["Mobile", "SQL", "Data management"],
+          featuredTechs: ["Mobile"],
         },
         {
           name: "Give It Away — reuse platform",

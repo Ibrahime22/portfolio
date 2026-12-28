@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
+import { LangueProvider } from "@/lib/langue";
 
 const titre = "Ibrahima Diallo — Développeur logiciel et technicien informatique";
 const description =
@@ -26,7 +28,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr">
-      <body>{children}</body>
+      <body>
+        <LangueProvider>{children}</LangueProvider>
+        <Analytics />
+      </body>
     </html>
   );
 }

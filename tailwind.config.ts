@@ -21,7 +21,7 @@ const config: Config = {
         surface2: "#f0efe9",
         ink: "#1a1a18",
         muted: "#6b6b65",
-        hint: "#9e9e97",
+        hint: "#6f6f68",
       },
     },
   },

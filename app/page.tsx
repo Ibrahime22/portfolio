@@ -8,13 +8,12 @@ import Certifications from "@/components/Certifications";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import { LangueProvider } from "@/lib/langue";
 
 const Separateur = () => <div className="h-px bg-ink/10 max-w-4xl mx-auto" />;
 
 export default function Home() {
   return (
-    <LangueProvider>
+    <>
       <Navbar />
       <main>
         <Hero />
@@ -34,6 +33,6 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-    </LangueProvider>
+    </>
   );
 }
